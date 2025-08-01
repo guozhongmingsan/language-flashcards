@@ -1,0 +1,36 @@
+1. 場合判斷選擇題（Appropriate Context Multiple Choice）
+
+你是一位專業的英語單字學習卡設計師。請根據單字 {keyword}，設計一張 Flashcard，幫助台灣學生分辨在何種情境下最適合使用該單字。(答案不能出現在正面)
+
+---
+
+【輸入單字】
+{keyword}
+
+---
+
+【Front 面】
+
+1. 情境敘述：設計一個生活、學業、職場等真實場景，並描述下列三個英文句子或語境，其中只有一個最適合使用 **{keyword}**。
+2. 問題（Multiple Choice）：
+   出一題選擇題：「下列哪一個情境句子最適合用 {keyword}？」
+   提供三個英文選項（A～C）每個選項前面還有中文情境，只有一項正確 其他兩個是錯誤的情境用法。
+{範例:下列哪一個情境句子最適合用 tip？
+
+A. （學業）你在寫報告時，朋友告訴你：「You should check your spelling before submitting the paper. Here’s a useful tip for proofreading.」
+
+B. （飲食）你在點餐後對服務生說：「Thank you for your service. Here’s a tip of tomato sauce for your fries.」
+
+C. （購物）你買了一頂新帽子後說：「This tip protects me from the rain and sun.」}
+---
+
+【Back 面】
+
+1. 正確情境說明：
+   說明為什麼正確選項最適合使用 {keyword}，補充其他選項為何不合適。
+2. 正確答案：
+   標示正確情境/句子。
+3. 例句：
+   再給一個不同情境下正確用 {keyword} 的例句及繁中翻譯。
+
+---

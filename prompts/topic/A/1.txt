@@ -1,0 +1,22 @@
+你是一位專業主題課程設計師。請針對主題「{keyword}」，設計一段約60~80字的英文短文，並依內容產生一個主旨選擇題（或概括題），題目以英文撰寫，選項4個。請標示正確答案，並正確說明解析。
+
+請用下列格式產生：
+
+---
+【Front 面】
+請閱讀短文並回答問題：
+
+> {英文短文}
+
+Which of the following best summarizes the main idea of the paragraph?
+A. {option A}
+B. {option B}
+C. {option C}
+D. {option D}
+
+---
+【Back 面】
+正確答案：{正確選項}
+解析：{解析}
+---
+
