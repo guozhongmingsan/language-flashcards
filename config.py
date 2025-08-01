@@ -9,7 +9,7 @@ config.py
 OPENAI_API_KEY = "OpenAI API Key（請改成自己的金鑰）"
 
 # 使用的 LLM 模型名稱
-MODEL_NAME = "gpt-4.1"  # 或 "gpt-4" 等
+MODEL_NAME = "gpt-4.1" 
 
 # Prompt 範本根目錄
 PROMPT_ROOT = os.path.join(os.path.dirname(__file__), "prompts")
